@@ -1,0 +1,8 @@
+# NEVER commit tokens or secrets!
+.env
+**/.env
+.env.*
+**/.env.*
+*.secret
+.DS_Store
+Thumbs.db
